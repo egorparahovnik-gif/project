@@ -1,0 +1,9 @@
+berries_bush.png
+bg.png
+branch.png
+fire_animated.png
+fire_off.png
+grass.png
+player_walk_sheet.png
+tree.png
+ui_menu.png
